@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public Calendar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="logo">MY<span>CALENDAR</span></div>
+        <div class="header-label">PUBLIC EVENTS & DATES</div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <p class="eyebrow">YOUR ONLINE CALENDAR</p>
+            <h1>Stay organized.<br><span>Never miss a date.</span></h1>
+            <p>Explore upcoming events, important dates and activities.</p>
+        </section>
+
+        <section class="calendar-section">
+
+            <div class="calendar-header">
+                <div>
+                    <p class="eyebrow">CALENDAR</p>
+                    <h2 id="monthYear">Month Year</h2>
+                </div>
+
+                <div class="calendar-buttons">
+                    <button id="prevMonth" aria-label="Previous month">‹</button>
+                    <button id="todayBtn">Today</button>
+                    <button id="nextMonth" aria-label="Next month">›</button>
+                </div>
+            </div>
+
+            <div class="calendar-grid">
+                <div class="weekdays">
+                    <div>Sun</div>
+                    <div>Mon</div>
+                    <div>Tue</div>
+                    <div>Wed</div>
+                    <div>Thu</div>
+                    <div>Fri</div>
+                    <div>Sat</div>
+                </div>
+
+                <div id="calendarDays" class="days-grid"></div>
+            </div>
+
+        </section>
+
+        <section class="events-section">
+            <div class="events-heading">
+                <div>
+                    <p class="eyebrow">WHAT'S HAPPENING</p>
+                    <h2>Upcoming Events</h2>
+                </div>
+            </div>
+
+            <div id="eventsList" class="events-list"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> My Calendar. All rights reserved.</p>
+        <p>Made for everyone.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
